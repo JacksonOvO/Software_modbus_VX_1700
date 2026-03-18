@@ -3,9 +3,9 @@
     <Tool>
         <Name>linker</Name>
         <Parent>
-            <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0718\PRJ\VX1700-modbus-0706\Release\Exe\VX1700-modbus-0706.out</Path>
+            <Path>C:\Users\14010\Desktop\work\Software_modbus_VX_1700\PRJ\VX1700-modbus-0722\Release\Exe\VX1700-modbus-0706.out</Path>
             <Output>
-                <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0718\PRJ\VX1700-modbus-0706\Release\List\VX1700-modbus-0706.map</Path>
+                <Path>C:\Users\14010\Desktop\work\Software_modbus_VX_1700\PRJ\VX1700-modbus-0722\Release\List\VX1700-modbus-0706.map</Path>
             </Output>
         </Parent>
         <Parent>
@@ -15,15 +15,21 @@
             </Output>
         </Parent>
         <Parent>
-            <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0718\PRJ\VX1700-modbus-0722\Release\Exe\VX1700-modbus-0706.out</Path>
-            <Output>
-                <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0718\PRJ\VX1700-modbus-0722\Release\List\VX1700-modbus-0706.map</Path>
-            </Output>
-        </Parent>
-        <Parent>
             <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0706\PRJ\VX1700-modbus-0706\Release\Exe\VX1700-modbus-0706.out</Path>
             <Output>
                 <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0706\PRJ\VX1700-modbus-0706\Release\List\VX1700-modbus-0706.map</Path>
+            </Output>
+        </Parent>
+        <Parent>
+            <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0718\PRJ\VX1700-modbus-0706\Release\Exe\VX1700-modbus-0706.out</Path>
+            <Output>
+                <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0718\PRJ\VX1700-modbus-0706\Release\List\VX1700-modbus-0706.map</Path>
+            </Output>
+        </Parent>
+        <Parent>
+            <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0718\PRJ\VX1700-modbus-0722\Release\Exe\VX1700-modbus-0706.out</Path>
+            <Output>
+                <Path>C:\Users\PC\Desktop\test\1700\VX1700-modbus-0718\PRJ\VX1700-modbus-0722\Release\List\VX1700-modbus-0706.map</Path>
             </Output>
         </Parent>
     </Tool>

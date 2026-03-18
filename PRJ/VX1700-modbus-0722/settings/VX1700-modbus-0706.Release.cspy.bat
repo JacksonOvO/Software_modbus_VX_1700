@@ -25,7 +25,7 @@ if not "%~1" == "" goto debugFile
 
 @echo on 
 
-"C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "D:\Program Files\feiq\Recv Files\1700\VX1700-modbus-0722\PRJ\VX1700-modbus-0722\settings\VX1700-modbus-0706.Release.general.xcl" --backend -f "D:\Program Files\feiq\Recv Files\1700\VX1700-modbus-0722\PRJ\VX1700-modbus-0722\settings\VX1700-modbus-0706.Release.driver.xcl" 
+"D:\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\14010\Desktop\work\Software_modbus_VX_1700\PRJ\VX1700-modbus-0722\settings\VX1700-modbus-0706.Release.general.xcl" --backend -f "C:\Users\14010\Desktop\work\Software_modbus_VX_1700\PRJ\VX1700-modbus-0722\settings\VX1700-modbus-0706.Release.driver.xcl" 
 
 @echo off 
 goto end 
@@ -34,7 +34,7 @@ goto end
 
 @echo on 
 
-"C:\Program Files\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "D:\Program Files\feiq\Recv Files\1700\VX1700-modbus-0722\PRJ\VX1700-modbus-0722\settings\VX1700-modbus-0706.Release.general.xcl" "--debug_file=%~1" --backend -f "D:\Program Files\feiq\Recv Files\1700\VX1700-modbus-0722\PRJ\VX1700-modbus-0722\settings\VX1700-modbus-0706.Release.driver.xcl" 
+"D:\IAR Systems\Embedded Workbench 9.2\common\bin\cspybat" -f "C:\Users\14010\Desktop\work\Software_modbus_VX_1700\PRJ\VX1700-modbus-0722\settings\VX1700-modbus-0706.Release.general.xcl" "--debug_file=%~1" --backend -f "C:\Users\14010\Desktop\work\Software_modbus_VX_1700\PRJ\VX1700-modbus-0722\settings\VX1700-modbus-0706.Release.driver.xcl" 
 
 @echo off 
 :end

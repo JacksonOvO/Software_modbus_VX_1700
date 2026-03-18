@@ -1,14 +1,14 @@
-"C:\Program Files\IAR Systems\Embedded Workbench 9.2\arm\bin\armPROC.dll" 
+"D:\IAR Systems\Embedded Workbench 9.2\arm\bin\armPROC.dll" 
 
-"C:\Program Files\IAR Systems\Embedded Workbench 9.2\arm\bin\armJLINK.dll" 
+"D:\IAR Systems\Embedded Workbench 9.2\arm\bin\armJLINK.dll" 
 
-"D:\Program Files\feiq\Recv Files\1700\VX1700-modbus-0722\PRJ\VX1700-modbus-0722\Release\Exe\VX1700-modbus-0706.out" 
+"C:\Users\14010\Desktop\work\Software_modbus_VX_1700\PRJ\VX1700-modbus-0722\Release\Exe\VX1700-modbus-0706.out" 
 
---plugin="C:\Program Files\IAR Systems\Embedded Workbench 9.2\arm\bin\armbat.dll" 
+--plugin="D:\IAR Systems\Embedded Workbench 9.2\arm\bin\armbat.dll" 
 
---device_macro="C:\Program Files\IAR Systems\Embedded Workbench 9.2\arm/config/debugger/ST/STM32F2xx.dmac" 
+--device_macro="D:\IAR Systems\Embedded Workbench 9.2\arm/config/debugger/ST/STM32F2xx.dmac" 
 
---flash_loader="C:\Program Files\IAR Systems\Embedded Workbench 9.2\arm/config/flashloader/ST/FlashSTM32F205xE.board" 
+--flash_loader="D:\IAR Systems\Embedded Workbench 9.2\arm/config/flashloader/ST/FlashSTM32F205xE.board" 
 
 
 
