@@ -1,0 +1,3022 @@
+$ EZ-EDS Version 3.21.1.20161208 Generated Electronic Data Sheet
+$
+$ ****************************************************************************
+$  
+$ ATTENTION:
+$  
+$  Changes in this file can cause configuration or communication problems.
+$  
+$ ****************************************************************************
+$  
+$ Changes:
+$  
+$  Version  Date       Name   Description
+$ -------------------------------------------------------------------------
+$  1.1      28.11.2018 NA     - created
+$  
+$ ****************************************************************************
+
+[File]
+        DescText = "EDS-File for EtherNet/IP Adapter Extended Config Demo Application";
+        CreateDate = 11-28-2018;
+        CreateTime = 10:30:20;
+        ModDate = 11-28-2018;
+        ModTime = 10:30:23;
+        Revision = 1.1;
+        HomeURL = "www.hilscher.com";
+
+
+[Device]
+        VendCode = 283;
+        VendName = "Hilscher GmbH";
+        ProdType = 12;
+        ProdTypeStr = "Communications Adapter";
+        ProdCode = 771;
+        MajRev = 1;
+        MinRev = 1;
+        ProdName = "EIS_V5_EXTENDED_CONFIG_DEMO";
+
+[Device Classification]
+        Class1 = EtherNetIP;
+
+
+[Params]
+        Param1 =
+                0,
+                ,,
+                0x0000,
+                0xC7,
+                2,
+                "Produced Data Size",
+                "",
+                "",
+                0,256,256,
+                ,,,,
+                ,,,,
+                0;
+        Param2 =
+                0,
+                ,,
+                0x0000,
+                0xC7,
+                2,
+                "Consumed Data Size",
+                "",
+                "",
+                0,256,256,
+                ,,,,
+                ,,,,
+                0;
+				
+        Param3 =
+                0,                      $ reserved, shall equal 0
+                ,,                      $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "RPI",                  $ name
+                "",                     $ units
+                "RPI Setting",          $ help string
+                2000,50000,30000,       $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places				
+
+        Param4 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 01",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module1",           $ name
+                "",                     $ units
+                "Select Module1 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum4 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param5 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 02",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module2",           $ name
+                "",                     $ units
+                "Select Module2 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum5 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param6 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 03",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module3",           $ name
+                "",                     $ units
+                "Select Module3 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum6 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param7 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 04",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module4",           $ name
+                "",                     $ units
+                "Select Module4 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum7 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param8 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 05",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module5",           $ name
+                "",                     $ units
+                "Select Module5 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum8 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param9 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 06",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module6",           $ name
+                "",                     $ units
+                "Select Module6 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum9 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param10 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 07",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module7",           $ name
+                "",                     $ units
+                "Select Module7 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum10 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param11 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 08",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module8",           $ name
+                "",                     $ units
+                "Select Module8 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum11 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param12 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 09",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module9",           $ name
+                "",                     $ units
+                "Select Module9 Type",  $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum12 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param13 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 0A",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module10",          $ name
+                "",                     $ units
+                "Select Module10 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum13 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param14 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 0B",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module11",          $ name
+                "",                     $ units
+                "Select Module11 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum14 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param15 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 0C",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module12",          $ name
+                "",                     $ units
+                "Select Module12 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum15 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param16 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 0D",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module13",          $ name
+                "",                     $ units
+                "Select Module13 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum16 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param17 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 0E",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module14",          $ name
+                "",                     $ units
+                "Select Module14 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum17 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param18 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 0F",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module15",          $ name
+                "",                     $ units
+                "Select Module15 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum18 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param19 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 10",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module16",          $ name
+                "",                     $ units
+                "Select Module16 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum19 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param20 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 11",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module17",          $ name
+                "",                     $ units
+                "Select Module17 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum20 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param21 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 12",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module18",          $ name
+                "",                     $ units
+                "Select Module18 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum21 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param22 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 13",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module19",          $ name
+                "",                     $ units
+                "Select Module19 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum22 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param23 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 14",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module20",          $ name
+                "",                     $ units
+                "Select Module20 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum23 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param24 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 15",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module21",          $ name
+                "",                     $ units
+                "Select Module21 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum24 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param25 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 16",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module22",          $ name
+                "",                     $ units
+                "Select Module22 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum25 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param26 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 17",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module23",          $ name
+                "",                     $ units
+                "Select Module23 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum26 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param27 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 18",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module24",          $ name
+                "",                     $ units
+                "Select Module24 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum27 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param28 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 19",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module25",          $ name
+                "",                     $ units
+                "Select Module25 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum28 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param29 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 1A",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module26",          $ name
+                "",                     $ units
+                "Select Module26 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum29 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param30 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 1B",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module27",          $ name
+                "",                     $ units
+                "Select Module27 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum30 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param31 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 1C",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module28",          $ name
+                "",                     $ units
+                "Select Module28 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum31 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param32 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 1D",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module29",          $ name
+                "",                     $ units
+                "Select Module29 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum32 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param33 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 1E",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module30",          $ name
+                "",                     $ units
+                "Select Module30 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum33 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param34 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 1F",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module31",          $ name
+                "",                     $ units
+                "Select Module31 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum34 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param35 =
+                0,                      $ reserved, shall equal 0
+                6,"20 6F 24 01 30 20",  $ Link Path Size, Link Path
+                0x0000,                 $ Descriptor
+                0xC8,                   $ Data Type
+                4,                      $ Data Size in bytes
+                "IO Module32",          $ name
+                "",                     $ units
+                "Select Module32 Type", $ help string
+                0,4294967295,0,         $ min, max, default data values
+                ,,,,                    $ mult, div, base, offset scaling
+                ,,,,                    $ mult, div, base, offset links
+                ;                       $ decimal places
+        Enum35 =
+                0,"None",
+                0x00000009,"EA1008",
+                0x00000006,"EA1108",
+                0x0000000F,"EA1016",
+                0x00000010,"EA1116",
+                0x00001032,"EA1032",
+                0x00001132,"EA1132",
+                0x0000000B,"EA2008",
+                0x0000000C,"EA2108",
+                0x00000011,"EA2016",
+                0x00000012,"EA2116",
+                0x00002032,"EA2032",
+                0x00002132,"EA2132",
+                0x0000003B,"EA2604",
+                0x00000031,"EA3004",
+                0x0000004A,"EA30C4",
+                0x000030C8,"EA30C8",
+                0x0000004B,"EA31C4",
+                0x00000059,"EA31C8",
+                0x0000004D,"EA30X4",
+                0x00000029,"EA3104",
+                0x00000032,"EA4004",
+                0x00000035,"EA4104",
+                0x0000005C,"EA41C4",
+                0x0000005B,"EA40C4",
+                0x0000003D,"EA40C8",
+                0x0000003F,"EA41C8",
+                0x00003C3C,"EA3604",
+                0x0000003A,"EA3614",
+                0x00000007,"EA5002",
+                0x00000008,"EA5003",
+                0x00000019,"EA5001",
+                0x00005012,"EA5012",
+                0x00000018,"EA5121",
+                0x00006001,"EA6001",
+                0x00000048,"EA6002",
+				0x00006010,"EA6010";
+
+        Param36 =
+                0,                      
+                6,"20 6F 24 02 30 01",  
+                0x0000,                
+                0xC7,                  
+                2,                     
+                "Encoder Resolution Ratio(1-65535)",         
+                "",                    
+                "", 
+                1,65535,1,         
+                ,,,,                   
+                ,,,,                    
+                ;
+				
+        Param37 =
+                0,                      
+                6,"20 6F 24 02 30 02",  
+                0x0000,                 
+                0xC6,                   
+                1,                      
+                "The Sample Accuracy Of Module(0-100)",         
+                "",                     
+                "", 
+                0,100,90,         
+                ,,,,                    
+                ,,,,                   
+                ;                     
+
+        Param38 =
+                0,                      
+                6,"20 6F 24 02 30 03",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Debounce Time",         
+                "",                    
+                "", 
+                1,10,3,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum38 =
+                1,"1ms",
+                2,"2ms",
+                3,"3ms",
+                4,"4ms",
+                5,"5ms",
+                6,"6ms",
+                7,"7ms",
+                8,"8ms",
+				9,"9ms",
+				10,"10ms";
+
+        Param39 =
+                0,                      
+                6,"20 6F 24 02 30 04",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "The Filter Algorithm Select",         
+                "",                    
+                "", 
+                0,0,0,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+
+        Param40 =
+                0,                      
+                6,"20 6F 24 02 30 05",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "The Filter Algorithm Parameters",         
+                "",                    
+                "", 
+                0,0,0,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Param41 =
+                0,                      
+                6,"20 6F 24 02 30 06",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Filter Width 3",         
+                "",                    
+                "", 
+                3,10,3,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum41 =
+                3,"Level 1",
+                4,"Level 2",
+                5,"Level 3",
+                6,"Level 4",
+                7,"Level 5",
+                8,"Level 6",
+                9,"Level 7",
+				10,"Level 8";
+
+        Param42 =
+                0,                      
+                6,"20 6F 24 02 30 07",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Filter Width 1",         
+                "",                    
+                "", 
+                1,6,3,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum42 =
+                1,"Level 1",
+                2,"Level 2",
+                3,"Level 3",
+                4,"Level 4",
+                5,"Level 5",
+                6,"Level 6";
+
+        Param43 =
+                0,                      
+                6,"20 6F 24 02 30 08",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Voltage Range",         
+                "",                    
+                "", 
+                1,4,1,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum43 =
+                1,"Voltage Range 0~10V",
+                2,"Voltage Range -10~10V",
+                3,"Voltage Range 0~5V",
+                4,"Voltage Range -5~5V";
+
+        Param44 =
+                0,                      
+                6,"20 6F 24 02 30 09",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Current Range",         
+                "",                    
+                "", 
+                1,2,1,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum44 =
+                1,"Current Range 4~20mA",
+                2,"Current Range 0~20mA";
+
+        Param45 =
+                0,                      
+                6,"20 6F 24 02 30 0A",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Voltage Current Range",         
+                "",                    
+                "", 
+                1,6,1,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum45 =
+                1,"Voltage Range 0~10V",
+                2,"Voltage Range -10~10V",
+                3,"Voltage Range 0~5V",
+                4,"Voltage Range -5~5V",
+                5,"Current Range 0~20mA",
+                6,"Current Range 4~20mA";
+
+        Param46 =
+                0,                      
+                6,"20 6F 24 02 30 0B",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Cold Junction Compensation",         
+                "",                    
+                "", 
+                0,1,0,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum46 =
+                0,"Internal",
+                1,"External";
+
+        Param47 =
+                0,                      
+                6,"20 6F 24 02 30 0C",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Filter Width 2",         
+                "",                    
+                "", 
+                0,5,0,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum47 =
+                0,"Level 1",
+                1,"Level 2",
+                2,"Level 3",
+                3,"Level 4",
+                4,"Level 5",
+                5,"Level 6";
+				
+        Param48 =
+                0,                      
+                6,"20 6F 24 02 30 0D",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "TC Type",         
+                "",                    
+                "", 
+                1,9,1,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum48 =
+                1,"K",
+                2,"J",
+                3,"T",
+                4,"E",
+                5,"N",				
+                6,"S",
+                7,"R",
+                8,"B",
+                9,"C";
+
+        Param49 =
+                0,                      
+                6,"20 6F 24 02 30 0E",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "RTD Type",         
+                "",                    
+                "", 
+                1,5,1,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum49 =
+                1,"PT100",
+                2,"PT200",
+                3,"PT500",
+                4,"PT1000",
+                5,"NI120";
+
+        Param50 =
+                0,                      
+                6,"20 6F 24 02 30 0F",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Connection Type",         
+                "",                    
+                "", 
+                0,2,1,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum50 =
+                0,"2 Wire",
+                1,"3 Wire",
+                2,"4 Wire";
+
+        Param51 =
+                0,                      
+                6,"20 6F 24 02 30 10",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Encoder Range Value",         
+                "",                    
+                "", 
+                0,1,0,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum51 =
+                0,"0~4294967295",
+                1,"-2147483648~2147483647";
+
+        Param52 =
+                0,                      
+                6,"20 6F 24 02 30 11",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Encoder Multiple Value",         
+                "",                    
+                "", 
+                1,4,1,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum52 =
+                1,"*1",
+                2,"*2",
+                4,"*4";
+	
+        Param53 =
+                0,                      
+                6,"20 6F 24 02 30 12",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Count Mode",         
+                "",                    
+                "", 
+                1,2,1,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum53 =
+                1,"Single Pulse",
+                2,"Double Pulse";
+	
+        Param54 =
+                0,                      
+                6,"20 6F 24 02 30 13",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Encoder Filter Width",         
+                "",                    
+                "", 
+                1,9,9,         
+                ,,,,                   
+                ,,,,                    
+                ;       
+                
+        Enum54 =
+                1,"Level 1",
+                2,"Level 2",
+                3,"Level 3",
+                4,"Level 4",
+                5,"Level 5",
+                6,"Level 6",
+                7,"Level 7",
+                8,"Level 8",
+                9,"Level 9";		
+
+        Param55 =
+                0,                      
+                6,"20 6F 24 02 30 14",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Encoder Filter Type 1",         
+                "",                    
+                "", 
+                0,7,0,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum55 =
+				0,"Type 1",
+                1,"Type 2",
+                2,"Type 3",
+                3,"Type 4",
+                4,"Type 5",
+                5,"Type 6",
+                6,"Type 7",
+                7,"Type 8";
+	
+        Param56 =
+                0,                      
+                6,"20 6F 24 02 30 15",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Encoder Rate Type",         
+                "",                    
+                "", 
+                0,4,0,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum56 =
+				0,"Type 1",
+                1,"Type 2",
+                2,"Type 3",
+                3,"Type 4",
+                4,"Type 5";
+				
+        Param57 =
+                0,                      
+                6,"20 6F 24 02 30 16",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Encoder Filter Type 2",         
+                "",                    
+                "", 
+                0,3,0,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum57 =
+				0,"None",
+                1,"50KHz~1MHz",
+                2,"1KHz~50KHz",
+                3,"1Hz~1KHz";
+	
+        Param58 =
+                0,                      
+                6,"20 6F 24 02 30 17",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Baud Rate",         
+                "",                    
+                "", 
+                0,9,3,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum58 =
+				0,"1200",
+                1,"2400",
+                2,"4800",
+                3,"9600",
+				4,"14400",
+                5,"19200",
+                6,"38400",
+                7,"56000",
+                8,"57600",
+                9,"115200";
+	
+        Param59 =
+                0,                      
+                6,"20 6F 24 02 30 18",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Data Bits",         
+                "",                    
+                "", 
+                8,8,8,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum59 =
+				8,"8 Bit";
+				
+        Param60 =
+                0,                      
+                6,"20 6F 24 02 30 19",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Parity Bits",         
+                "",                    
+                "", 
+                0,2,2,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum60 =
+				0,"None",
+				1,"Odd",
+				2,"Even";						
+
+        Param61 =
+                0,                      
+                6,"20 6F 24 02 30 1A",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Stop Bits",         
+                "",                    
+                "", 
+                1,2,1,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum61 =
+				1,"1 Bit",
+				2,"2 Bits";
+	
+        Param62 =
+                0,                      
+                6,"20 6F 24 02 30 1B",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Communication Protocol",         
+                "",                    
+                "", 
+                0,1,0,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum62 =
+				0,"RS232",
+				1,"RS485";
+	
+        Param63 =
+                0,                      
+                6,"20 6F 24 02 30 1C",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Interval Time",         
+                "",                    
+                "", 
+                1,15,7,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum63 =
+                1,"Level 1",
+                2,"Level 2",
+                3,"Level 3",
+				4,"Level 4",
+                5,"Level 5",
+                6,"Level 6",
+                7,"Level 7",
+                8,"Level 8",
+                9,"Level 9",
+                10,"Level 10",
+                11,"Level 11",
+                12,"Level 12",
+				13,"Level 13",
+                14,"Level 14",
+                15,"Level 15";
+
+        Param64 =
+                0,                      
+                6,"20 6F 24 02 30 1D",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Communication Mode",         
+                "",                    
+                "", 
+                0,1,0,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum64 =
+                0,"Master",
+                1,"Slave";
+	
+        Param65 =
+                0,                      
+                6,"20 6F 24 02 30 1E",  
+                0x0000,                
+                0xC6,                  
+                1,                     
+                "Rev Mode",         
+                "",                    
+                "", 
+                0,1,0,         
+                ,,,,                   
+                ,,,,                    
+                ;    
+
+        Enum65 =
+                0,"Rev By Char Interval",
+                1,"Rev By Data Length";
+				
+[Assembly]
+        Object_Name = "Assembly Object";
+        Object_Class_Code = 0x04;
+        Assem100 =
+                "Consuming Assembly (O2T)",
+                ,
+                256,
+                0x0000,
+                ,,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2,
+                16,Param2;
+				
+        Assem101 =
+                "Producing Assembly (T2O)",
+                ,
+                256,
+                0x0000,
+                ,,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1,
+                16,Param1;
+
+        Assem102 =
+                "Configuration Assembly",
+                ,
+                160,
+                0x0000,
+                ,,
+                32,Param4,
+				32,Param5,
+                32,Param6,
+				32,Param7,
+                32,Param8,
+				32,Param9,	
+                32,Param10,
+				32,Param11,
+                32,Param12,
+				32,Param13,
+                32,Param14,
+				32,Param15,
+                32,Param16,
+				32,Param17,
+                32,Param18,
+				32,Param19,
+                32,Param20,
+				32,Param21,
+                32,Param22,
+				32,Param23,
+                32,Param24,
+				32,Param25,
+                32,Param26,
+				32,Param27,
+                32,Param28,
+				32,Param29,
+				32,Param30,
+                32,Param31,
+				32,Param32,
+                32,Param33,
+				32,Param34,
+                32,Param35,
+				16,Param36,
+                8,Param37,
+				8,Param38,
+                8,Param39,
+				8,Param40,
+                8,Param41,
+				8,Param42,
+                8,Param43,
+				8,Param44,
+                8,Param45,
+				8,Param46,
+                8,Param47,
+				8,Param48,
+                8,Param49,
+				8,Param50,
+                8,Param51,
+				8,Param52,
+                8,Param53,
+				8,Param54,
+                8,Param55,
+				8,Param56,
+                8,Param57,
+				8,Param58,
+                8,Param59,
+				8,Param60,
+                8,Param61,
+				8,Param62,
+                8,Param63,
+				8,Param64,
+                8,Param65;
+				
+[Connection Manager]
+        Object_Name = "Connection Manager Object";
+        Object_Class_Code = 0x06;
+        Connection1 =
+                0x04010002,             $ Trigger and Transport
+                0x44640405,             $ Point Multicast
+                Param3,Param2,Assem100, $ OT RPI Size format
+                Param3,Param1,Assem101, $ TO rpi size format
+                ,,                      $ config 1
+                ,Assem102,              $ config 2
+                "Exclusive Owner ",     $ connection name
+                "",                     $ help string
+                "20 04 24 66 2C 64 2C 65";    $ path
+
+        Connection2 =
+                0x01010002,             $ Trigger and Transport
+                0x44240305,             $ Point Multicast
+                ,0,,                    $ OT RPI Size format
+                Param3,,Assem101,       $ TO rpi size format
+                ,,                      $ config 1
+                ,Assem102,              $ config 2
+                "Listen Only",          $ connection name
+                "",                     $ help string
+                "20 04 24 66 2C C0 2C 65";    $ path
+
+        Connection3 =
+                0x02010002,             $ Trigger and Transport
+                0x44640305,             $ Point Multicast
+                ,0,,                    $ OT RPI Size format
+                Param3,,Assem101,       $ TO rpi size format
+                ,,                      $ config 1
+                ,Assem102,              $ config 2
+                "Input Only",           $ connection name
+                "",                     $ help string
+                "20 04 24 66 2C C1 2C 65";    $ path
+
+[Capacity]
+        ConnOverhead = .004;            $ Connection Overhead
+
+        MaxIOConnections = 3;           $ Maximum number of Class 1 Connections
+        MaxMsgConnections = 6;          $ Maximum number of Class 3 Connections
+        TSpec1 = TxRx, 10, 2000;        $ packets per sec @ 10 bytes
+        TSpec2 = TxRx, 504, 1500;       $ packets per sec @ 504 bytes
+
+[DLR Class]
+        Revision = 3;
+        Object_Name = "Device Level Ring Object";
+        Object_Class_Code = 0x47;
+        MaxInst = 1;
+        Number_Of_Static_Instances = 1;
+        Max_Number_Of_Dynamic_Instances = 0;
+
+[TCP/IP Interface Class]
+        Revision = 4;
+        Object_Name = "TCP/IP Interface Object";
+        Object_Class_Code = 0xF5;
+        MaxInst = 1;
+        Number_Of_Static_Instances = 1;
+        Max_Number_Of_Dynamic_Instances = 0;
+
+[Ethernet Link Class]
+        Revision = 4;
+        Object_Name = "Ethernet Link Object";
+        Object_Class_Code = 0xF6;
+        MaxInst = 2;
+        Number_Of_Static_Instances = 2;
+        Max_Number_Of_Dynamic_Instances = 0;
+        InterfaceLabel1 = "Port0";
+        InterfaceLabel2 = "Port1";
+
+$ ****************************************************************************
+$ EOF
+$ ****************************************************************************

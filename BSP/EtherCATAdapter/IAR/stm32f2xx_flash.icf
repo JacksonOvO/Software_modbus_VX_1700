@@ -1,0 +1,64 @@
+/*###ICF### Section handled by ICF editor, don't touch! ****/
+/*-Editor annotation file-*/
+/* IcfEditorFile="$TOOLKIT_DIR$\config\ide\IcfEditor\cortex_v1_0.xml" */
+/*-Specials-*/
+define symbol __ICFEDIT_intvec_start__ = 0x08000000;
+/*-Memory Regions-*/
+/* Code Region */
+define symbol __ICFEDIT_region_CODE_1_start__ = 0x08000000;
+define symbol __ICFEDIT_region_CODE_1_end__   = 0x08003FFF;
+define symbol __ICFEDIT_region_CODE_2_start__ = 0x08010000;
+define symbol __ICFEDIT_region_CODE_2_end__   = 0x0803FFFF;
+
+/* ConfigFile Region */
+define symbol __ICFEDIT_region_ConfigFile_start__ = 0x08004000;
+define symbol __ICFEDIT_region_ConfigFile_end__   = 0x08007FFF;
+
+/* Device Info Region */
+define symbol __ICFEDIT_region_DeviceInfo_start__ = 0x08008000;
+define symbol __ICFEDIT_region_DeviceInfo_end__   = 0x0800BFFF;
+
+/* Upgrade and Misc information */
+define symbol __ICFEDIT_MiscInfo_start__ = 0x0800C000;
+define symbol __ICFEDIT_UpgradeFunction_start__ = 0x0800C400;
+define symbol __ICFEDIT_UpgradeCode_start__ = 0x0800D400;
+define symbol __ICFEDIT_UpgradeInfo_start__ = 0x0800FF00;
+
+/* Backup Code Region for Upgrade */
+define symbol __ICFEDIT_region_BackupCode_start__ = 0x08040000;
+define symbol __ICFEDIT_region_BackupCode_end__   = 0x0807FFFF;
+
+define symbol __ICFEDIT_region_RAM_start__ = 0x20000000;
+define symbol __ICFEDIT_region_RAM_end__   = 0x20020000;
+/*-Sizes-*/
+define symbol __ICFEDIT_size_cstack__ = 0x2000;
+define symbol __ICFEDIT_size_heap__   = 0x2000;
+/**** End of ICF editor section. ###ICF###*/
+
+
+define memory mem with size = 4G;
+define region CODE_region   = mem:[from __ICFEDIT_region_CODE_1_start__   to __ICFEDIT_region_CODE_1_end__] |  mem:[from __ICFEDIT_region_CODE_2_start__   to __ICFEDIT_region_CODE_2_end__];
+define region GWConfig_region   = mem:[from __ICFEDIT_region_ConfigFile_start__   to __ICFEDIT_region_DeviceInfo_end__];
+define region RAM_region   = mem:[from __ICFEDIT_region_RAM_start__   to __ICFEDIT_region_RAM_end__];
+
+define block CSTACK    with alignment = 8, size = __ICFEDIT_size_cstack__   { };
+define block HEAP      with alignment = 8, size = __ICFEDIT_size_heap__     { };
+
+initialize by copy { readwrite };
+do not initialize  { section .noinit };
+
+place at address mem:__ICFEDIT_intvec_start__ { readonly section .intvec };
+
+place in GWConfig_region   { readonly section .GWConfigInfo };
+
+place at address mem:__ICFEDIT_MiscInfo_start__ { readonly section .GWMiscInfo };
+place at address mem:__ICFEDIT_UpgradeFunction_start__ { readonly section .EtherCATAdapterUpgrade};
+place at address mem:__ICFEDIT_UpgradeCode_start__ { section .text object AdapterIAPDriver.o };
+place at address mem:__ICFEDIT_UpgradeInfo_start__ { readonly section .GWUpgradeInfo };
+
+/*place at address mem:0x0800DA00 { readonly section .GWConfigInfo };*/
+
+
+place in CODE_region   { readonly };
+place in RAM_region   { readwrite,
+                        block CSTACK, block HEAP };

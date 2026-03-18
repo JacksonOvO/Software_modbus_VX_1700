@@ -1,0 +1,191 @@
+#Generating source browse information for project FR8200_LAN9252
+
+
+#Abbreviations
+cc = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\SourceIndexer.exe
+ll = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\PbdLink.exe
+bd = C$:\Program$ Files$ (x86)\IAR$ Systems\Embedded$ Workbench$ 8.3\common\bin\makeBrowseData.exe
+
+
+
+#Rules
+rule index
+  depfile = $out.dep
+  command = $cc -out=$out -f $in
+rule link
+  command = $ll -M $out $in
+rule browsedata
+  command = $bd $in -output  $out
+
+
+
+#Build steps
+build LogManage.pbi : index LogManage.xcl
+build WatchDog.pbi : index WatchDog.xcl
+build EtherCATCommunication.pbi : index EtherCATCommunication.xcl
+build MbCommunication.pbi : index MbCommunication.xcl
+build ConfigFiles.pbi : index ConfigFiles.xcl
+build ConfigInteractive.pbi : index ConfigInteractive.xcl
+build ConfigMsg.pbi : index ConfigMsg.xcl
+build GwInit.pbi : index GwInit.xcl
+build HModbusOptimize.pbi : index HModbusOptimize.xcl
+build MbsInteractive.pbi : index MbsInteractive.xcl
+build PlcInteractive.pbi : index PlcInteractive.xcl
+build Scan.pbi : index Scan.xcl
+build main.pbi : index main.xcl
+build system_stm32f2xx.pbi : index system_stm32f2xx.xcl
+build bsp.pbi : index bsp.xcl
+build bsp_int.pbi : index bsp_int.xcl
+build cifXDownload.pbi : index cifXDownload.xcl
+build cifXEndianess.pbi : index cifXEndianess.xcl
+build cifXFunctions.pbi : index cifXFunctions.xcl
+build cifXHWFunctions.pbi : index cifXHWFunctions.xcl
+build cifXInit.pbi : index cifXInit.xcl
+build cifXInterrupt.pbi : index cifXInterrupt.xcl
+build Hilmd5.pbi : index Hilmd5.xcl
+build netX5x_hboot.pbi : index netX5x_hboot.xcl
+build netX5xx_hboot.pbi : index netX5xx_hboot.xcl
+build netX90_netX4x00.pbi : index netX90_netX4x00.xcl
+build OS_Custom_STM32.pbi : index OS_Custom_STM32.xcl
+build OS_SPICustom_STM32.pbi : index OS_SPICustom_STM32.xcl
+build SerialDPMInterface.pbi : index SerialDPMInterface.xcl
+build TKitUser_Custom_STM32.pbi : index TKitUser_Custom_STM32.xcl
+build App_DemoApplication.pbi : index App_DemoApplication.xcl
+build App_DemoApplicationFunctions.pbi : index App_DemoApplicationFunctions.xcl
+build App_EventHandler.pbi : index App_EventHandler.xcl
+build App_PacketCommunication.pbi : index App_PacketCommunication.xcl
+build App_SystemPackets.pbi : index App_SystemPackets.xcl
+build App_TerminalHandler.pbi : index App_TerminalHandler.xcl
+build hostAbstractionLayer_STM32.pbi : index hostAbstractionLayer_STM32.xcl
+build AdapterIAPDriver.pbi : index AdapterIAPDriver.xcl
+build ECATAdapterMonitorDriver.pbi : index ECATAdapterMonitorDriver.xcl
+build ET1100Driver.pbi : index ET1100Driver.xcl
+build aoeappl.pbi : index aoeappl.xcl
+build bootmode.pbi : index bootmode.xcl
+build cia402appl.pbi : index cia402appl.xcl
+build coeappl.pbi : index coeappl.xcl
+build diag.pbi : index diag.xcl
+build ecataoe.pbi : index ecataoe.xcl
+build ecatappl.pbi : index ecatappl.xcl
+build ecatcoe.pbi : index ecatcoe.xcl
+build ecateoe.pbi : index ecateoe.xcl
+build ecatfoe.pbi : index ecatfoe.xcl
+build ecatslv.pbi : index ecatslv.xcl
+build ecatsoe.pbi : index ecatsoe.xcl
+build el9800appl.pbi : index el9800appl.xcl
+build el9800hw.pbi : index el9800hw.xcl
+build emcy.pbi : index emcy.xcl
+build eoeappl.pbi : index eoeappl.xcl
+build fc1100hw.pbi : index fc1100hw.xcl
+build foeappl.pbi : index foeappl.xcl
+build mailbox.pbi : index mailbox.xcl
+build mcihw.pbi : index mcihw.xcl
+build objdef.pbi : index objdef.xcl
+build sdoserv.pbi : index sdoserv.xcl
+build FSMC.pbi : index FSMC.xcl
+build APPFlash.pbi : index APPFlash.xcl
+build misc.pbi : index misc.xcl
+build stm32f2xx_adc.pbi : index stm32f2xx_adc.xcl
+build stm32f2xx_can.pbi : index stm32f2xx_can.xcl
+build stm32f2xx_crc.pbi : index stm32f2xx_crc.xcl
+build stm32f2xx_cryp.pbi : index stm32f2xx_cryp.xcl
+build stm32f2xx_cryp_aes.pbi : index stm32f2xx_cryp_aes.xcl
+build stm32f2xx_cryp_des.pbi : index stm32f2xx_cryp_des.xcl
+build stm32f2xx_cryp_tdes.pbi : index stm32f2xx_cryp_tdes.xcl
+build stm32f2xx_dac.pbi : index stm32f2xx_dac.xcl
+build stm32f2xx_dbgmcu.pbi : index stm32f2xx_dbgmcu.xcl
+build stm32f2xx_dcmi.pbi : index stm32f2xx_dcmi.xcl
+build stm32f2xx_dma.pbi : index stm32f2xx_dma.xcl
+build stm32f2xx_exti.pbi : index stm32f2xx_exti.xcl
+build stm32f2xx_flash.pbi : index stm32f2xx_flash.xcl
+build stm32f2xx_fsmc.pbi : index stm32f2xx_fsmc.xcl
+build stm32f2xx_gpio.pbi : index stm32f2xx_gpio.xcl
+build stm32f2xx_hash.pbi : index stm32f2xx_hash.xcl
+build stm32f2xx_hash_md5.pbi : index stm32f2xx_hash_md5.xcl
+build stm32f2xx_hash_sha1.pbi : index stm32f2xx_hash_sha1.xcl
+build stm32f2xx_i2c.pbi : index stm32f2xx_i2c.xcl
+build stm32f2xx_iwdg.pbi : index stm32f2xx_iwdg.xcl
+build stm32f2xx_pwr.pbi : index stm32f2xx_pwr.xcl
+build stm32f2xx_rcc.pbi : index stm32f2xx_rcc.xcl
+build stm32f2xx_rtc.pbi : index stm32f2xx_rtc.xcl
+build stm32f2xx_sdio.pbi : index stm32f2xx_sdio.xcl
+build stm32f2xx_spi.pbi : index stm32f2xx_spi.xcl
+build stm32f2xx_syscfg.pbi : index stm32f2xx_syscfg.xcl
+build stm32f2xx_tim.pbi : index stm32f2xx_tim.xcl
+build stm32f2xx_usart.pbi : index stm32f2xx_usart.xcl
+build stm32f2xx_wwdg.pbi : index stm32f2xx_wwdg.xcl
+build STF2USARTDriver.pbi : index STF2USARTDriver.xcl
+build AppOMB_DemoApplication.pbi : index AppOMB_DemoApplication.xcl
+build AppOMB_DemoApplication_DDP.pbi : index AppOMB_DemoApplication_DDP.xcl
+build AppOMB_DemoApplication_RegisterWindow.pbi : index AppOMB_DemoApplication_RegisterWindow.xcl
+build AppOMB_DemoApplication_Remanent.pbi : index AppOMB_DemoApplication_Remanent.xcl
+build AppOMB_DemoApplicationFunctions.pbi : index AppOMB_DemoApplicationFunctions.xcl
+build cmsis_os2.pbi : index cmsis_os2.xcl
+build croutine.pbi : index croutine.xcl
+build event_groups.pbi : index event_groups.xcl
+build heap_4.pbi : index heap_4.xcl
+build list.pbi : index list.xcl
+build port.pbi : index port.xcl
+build queue.pbi : index queue.xcl
+build stream_buffer.pbi : index stream_buffer.xcl
+build tasks.pbi : index tasks.xcl
+build timers.pbi : index timers.xcl
+build cpu_c.pbi : index cpu_c.xcl
+build cpu_core.pbi : index cpu_core.xcl
+build lib_ascii.pbi : index lib_ascii.xcl
+build lib_math.pbi : index lib_math.xcl
+build lib_mem.pbi : index lib_mem.xcl
+build lib_str.pbi : index lib_str.xcl
+build os_app_hooks.pbi : index os_app_hooks.xcl
+build os_cfg_app.pbi : index os_cfg_app.xcl
+build os_core.pbi : index os_core.xcl
+build os_cpu_c.pbi : index os_cpu_c.xcl
+build os_dbg.pbi : index os_dbg.xcl
+build os_flag.pbi : index os_flag.xcl
+build os_int.pbi : index os_int.xcl
+build os_mem.pbi : index os_mem.xcl
+build os_msg.pbi : index os_msg.xcl
+build os_mutex.pbi : index os_mutex.xcl
+build os_pend_multi.pbi : index os_pend_multi.xcl
+build os_prio.pbi : index os_prio.xcl
+build os_q.pbi : index os_q.xcl
+build os_sem.pbi : index os_sem.xcl
+build os_stat.pbi : index os_stat.xcl
+build os_task.pbi : index os_task.xcl
+build os_tick.pbi : index os_tick.xcl
+build os_time.pbi : index os_time.xcl
+build os_tmr.pbi : index os_tmr.xcl
+build os_var.pbi : index os_var.xcl
+build mbutils.pbi : index mbutils.xcl
+build mbmfunccoils.pbi : index mbmfunccoils.xcl
+build mbmfunccustom1.pbi : index mbmfunccustom1.xcl
+build mbmfuncdisc.pbi : index mbmfuncdisc.xcl
+build mbmfuncfiles.pbi : index mbmfuncfiles.xcl
+build mbmfuncholding.pbi : index mbmfuncholding.xcl
+build mbmfuncinput.pbi : index mbmfuncinput.xcl
+build mbmfuncraw.pbi : index mbmfuncraw.xcl
+build mbmfuncslaveid.pbi : index mbmfuncslaveid.xcl
+build mbmcrc.pbi : index mbmcrc.xcl
+build mbmrtu.pbi : index mbmrtu.xcl
+build mbm.pbi : index mbm.xcl
+build mbportevent.pbi : index mbportevent.xcl
+build mbportother.pbi : index mbportother.xcl
+build mbportserial.pbi : index mbportserial.xcl
+build mbporttimer.pbi : index mbporttimer.xcl
+build FR8200_LAN9252_part0.pbi : link LogManage.pbi WatchDog.pbi EtherCATCommunication.pbi MbCommunication.pbi ConfigFiles.pbi ConfigInteractive.pbi ConfigMsg.pbi GwInit.pbi HModbusOptimize.pbi MbsInteractive.pbi PlcInteractive.pbi Scan.pbi
+build FR8200_LAN9252_part1.pbi : link main.pbi system_stm32f2xx.pbi bsp.pbi bsp_int.pbi cifXDownload.pbi cifXEndianess.pbi cifXFunctions.pbi cifXHWFunctions.pbi cifXInit.pbi cifXInterrupt.pbi Hilmd5.pbi netX5x_hboot.pbi
+build FR8200_LAN9252_part2.pbi : link netX5xx_hboot.pbi netX90_netX4x00.pbi OS_Custom_STM32.pbi OS_SPICustom_STM32.pbi SerialDPMInterface.pbi TKitUser_Custom_STM32.pbi App_DemoApplication.pbi App_DemoApplicationFunctions.pbi App_EventHandler.pbi App_PacketCommunication.pbi App_SystemPackets.pbi App_TerminalHandler.pbi
+build FR8200_LAN9252_part3.pbi : link hostAbstractionLayer_STM32.pbi AdapterIAPDriver.pbi ECATAdapterMonitorDriver.pbi ET1100Driver.pbi aoeappl.pbi bootmode.pbi cia402appl.pbi coeappl.pbi diag.pbi ecataoe.pbi ecatappl.pbi ecatcoe.pbi
+build FR8200_LAN9252_part4.pbi : link ecateoe.pbi ecatfoe.pbi ecatslv.pbi ecatsoe.pbi el9800appl.pbi el9800hw.pbi emcy.pbi eoeappl.pbi fc1100hw.pbi foeappl.pbi mailbox.pbi mcihw.pbi
+build FR8200_LAN9252_part5.pbi : link objdef.pbi sdoserv.pbi FSMC.pbi APPFlash.pbi misc.pbi stm32f2xx_adc.pbi stm32f2xx_can.pbi stm32f2xx_crc.pbi stm32f2xx_cryp.pbi stm32f2xx_cryp_aes.pbi stm32f2xx_cryp_des.pbi stm32f2xx_cryp_tdes.pbi
+build FR8200_LAN9252_part6.pbi : link stm32f2xx_dac.pbi stm32f2xx_dbgmcu.pbi stm32f2xx_dcmi.pbi stm32f2xx_dma.pbi stm32f2xx_exti.pbi stm32f2xx_flash.pbi stm32f2xx_fsmc.pbi stm32f2xx_gpio.pbi stm32f2xx_hash.pbi stm32f2xx_hash_md5.pbi stm32f2xx_hash_sha1.pbi stm32f2xx_i2c.pbi
+build FR8200_LAN9252_part7.pbi : link stm32f2xx_iwdg.pbi stm32f2xx_pwr.pbi stm32f2xx_rcc.pbi stm32f2xx_rtc.pbi stm32f2xx_sdio.pbi stm32f2xx_spi.pbi stm32f2xx_syscfg.pbi stm32f2xx_tim.pbi stm32f2xx_usart.pbi stm32f2xx_wwdg.pbi STF2USARTDriver.pbi AppOMB_DemoApplication.pbi
+build FR8200_LAN9252_part8.pbi : link AppOMB_DemoApplication_DDP.pbi AppOMB_DemoApplication_RegisterWindow.pbi AppOMB_DemoApplication_Remanent.pbi AppOMB_DemoApplicationFunctions.pbi cmsis_os2.pbi croutine.pbi event_groups.pbi heap_4.pbi list.pbi port.pbi queue.pbi stream_buffer.pbi
+build FR8200_LAN9252_part9.pbi : link tasks.pbi timers.pbi cpu_c.pbi cpu_core.pbi lib_ascii.pbi lib_math.pbi lib_mem.pbi lib_str.pbi os_app_hooks.pbi os_cfg_app.pbi os_core.pbi os_cpu_c.pbi
+build FR8200_LAN9252_part10.pbi : link os_dbg.pbi os_flag.pbi os_int.pbi os_mem.pbi os_msg.pbi os_mutex.pbi os_pend_multi.pbi os_prio.pbi os_q.pbi os_sem.pbi os_stat.pbi os_task.pbi
+build FR8200_LAN9252_part11.pbi : link os_tick.pbi os_time.pbi os_tmr.pbi os_var.pbi mbutils.pbi mbmfunccoils.pbi mbmfunccustom1.pbi mbmfuncdisc.pbi mbmfuncfiles.pbi mbmfuncholding.pbi mbmfuncinput.pbi mbmfuncraw.pbi
+build FR8200_LAN9252_part12.pbi : link mbmfuncslaveid.pbi mbmcrc.pbi mbmrtu.pbi mbm.pbi mbportevent.pbi mbportother.pbi mbportserial.pbi mbporttimer.pbi
+build FR8200_LAN9252.pbd : link FR8200_LAN9252_part0.pbi FR8200_LAN9252_part1.pbi FR8200_LAN9252_part2.pbi FR8200_LAN9252_part3.pbi FR8200_LAN9252_part4.pbi FR8200_LAN9252_part5.pbi FR8200_LAN9252_part6.pbi FR8200_LAN9252_part7.pbi FR8200_LAN9252_part8.pbi FR8200_LAN9252_part9.pbi FR8200_LAN9252_part10.pbi FR8200_LAN9252_part11.pbi FR8200_LAN9252_part12.pbi
+build FR8200_LAN9252.pbw : browsedata FR8200_LAN9252.pbd
+
+

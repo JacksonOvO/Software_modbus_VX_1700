@@ -1,0 +1,7 @@
+lib_ascii.pbi: \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\OS\EtherCATAdapter\uC-LIB\lib_ascii.c \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\OS\EtherCATAdapter\uC-LIB\lib_ascii.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-CPU\ARM-Cortex-M3\IAR\cpu.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-CPU\cpu_def.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\cpu_cfg.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\OS\EtherCATAdapter\uC-LIB\lib_def.h

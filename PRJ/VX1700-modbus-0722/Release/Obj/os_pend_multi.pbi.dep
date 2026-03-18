@@ -1,0 +1,15 @@
+os_pend_multi.pbi: \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\OS\EtherCATAdapter\uCOS-III\Source\os_pend_multi.c \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\OS\EtherCATAdapter\uCOS-III\Source\os.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\os_cfg.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-CPU\ARM-Cortex-M3\IAR\cpu.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-CPU\cpu_def.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\cpu_cfg.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-CPU\cpu_core.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-LIB\lib_def.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-LIB\lib_mem.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\lib_cfg.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-LIB\lib_str.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uC-LIB\lib_ascii.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\OS\EtherCATAdapter\uCOS-III\Source\os_type.h \
+  C:\Users\ThinkPad\Desktop\1\netx90_AIR_EIP\ -\ modbus\PRJ\FR8200_LAN9252\..\..\OS\EtherCATAdapter\uCOS-III\Ports\ARM-Cortex-M3\Generic\IAR\os_cpu.h

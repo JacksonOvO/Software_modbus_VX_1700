@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BuildDb>
+    <Tool>
+        <Name>linker</Name>
+        <Parent>
+            <Path>G:\zxk\netx90_AIR_EIP - modbus-0305\PRJ\FR8200_LAN9252\Release\Exe\FR8200_LAN9252.elf</Path>
+            <Output>
+                <Path>G:\zxk\netx90_AIR_EIP - modbus-0305\PRJ\FR8200_LAN9252\Release\List\FR8200_LAN9252.map</Path>
+            </Output>
+        </Parent>
+        <Parent>
+            <Path>D:\devel_giteea\netx90_AIR_EIP - modbus-0305\PRJ\FR8200_LAN9252\Release\Exe\FR8200_LAN9252.elf</Path>
+            <Output>
+                <Path>D:\devel_giteea\netx90_AIR_EIP - modbus-0305\PRJ\FR8200_LAN9252\Release\List\FR8200_LAN9252.map</Path>
+            </Output>
+        </Parent>
+        <Parent>
+            <Path>G:\zxk\netx90_AIR_EIP - modbus-0620\PRJ\FR8200_LAN9252\Release\Exe\FR8200_LAN9252.elf</Path>
+            <Output>
+                <Path>G:\zxk\netx90_AIR_EIP - modbus-0620\PRJ\FR8200_LAN9252\Release\List\FR8200_LAN9252.map</Path>
+            </Output>
+        </Parent>
+        <Parent>
+            <Path>G:\zxk\03_project\netx90_AIR_EIP - modbus-0701\netx90_AIR_EIP - modbus-0701\PRJ\FR8200_LAN9252\Release\Exe\FR8200_LAN9252.elf</Path>
+            <Output>
+                <Path>G:\zxk\03_project\netx90_AIR_EIP - modbus-0701\netx90_AIR_EIP - modbus-0701\PRJ\FR8200_LAN9252\Release\List\FR8200_LAN9252.map</Path>
+            </Output>
+        </Parent>
+    </Tool>
+</BuildDb>
